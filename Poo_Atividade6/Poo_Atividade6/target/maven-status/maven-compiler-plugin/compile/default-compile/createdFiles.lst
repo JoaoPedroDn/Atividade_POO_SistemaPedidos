@@ -1,0 +1,12 @@
+Poo\Cliente.class
+Poo\Application.class
+Poo\ClientePF.class
+Poo\StatusPagamento.class
+Poo\ClientePJ.class
+Poo\Produto.class
+Poo\IPagamento.class
+Poo\PagamentoCartaoCredito.class
+Poo\ItemPedido.class
+Poo\PagamentoBoleto.class
+Poo\Pedidos.class
+Poo\SistemaPedidos.class
